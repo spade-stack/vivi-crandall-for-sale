@@ -1,7 +1,9 @@
 # Vivi Crandall — currently for sale (grid)
 
-Last updated: 2026-11-10 (Mountain). Active buyable only. No plates. Sections sorted price high→low.
+Last updated: 2026-11-16 (Mountain). Active buyable only. No plates. Sections sorted price high→low.
 Open this folder’s `sale-grid.html` for the visual grid.
+
+**2026-11-16 update:** **eBay** (Playwright search 403 on every retry; read via WebFetch: quoted 233 results, Art cat 550 54 results; item pages via WebFetch, several timed out): **+3 new** (prints.com relists, new item IDs not captured — links are seller searches): **Buddy System – Wolves/Rams** $799.99 BO (Nov 10), **Belly Deep and Blowin – Wolf** $649.99 BO (Nov 10), **Bull Rush – Buffalo** $299.99 BO (Nov 12). **Relinked** (prints.com relists, same price): **Night Watch** $409.99 (relisted Nov 15; old `336791609503` ended Nov 12) and **Dew Drop Inn – Owl** $379.99 (relisted Nov 12; old `336788864976` ended Nov 10). **−3 ended (seller-ended):** ★ **Shadow Play AP 6/50** $2,000 `237146903543` (Kelly’s, ended Nov 11 — artist-proof section card removed; Kelly’s own site Lot of 16 incl. Shadow Play 6/50 still live $7,500), **Lot of 14** $7,500 `336865651528` (Kelly’s, ended Nov 11; Kelly’s eBay store has 0 Vivi results), **Night Watch 618/760** $375 `366794889934` (Art.Finders, ended Nov 14). No price changes found (Rams oil still $4,100). Item pages re-read live: 306373740237, 226162457012, 388603976986, 318816286985, 281783569848, 263579309390, 263465869147, 187318511958, 820333019948, 820337432195, 128073267853, 128016918456, 115419570180; others matched in search results by title/price/seller; **not individually re-verified (timeouts, carried forward):** 237052229118, 177695954724, 188162900242, 326104763355. **Auctions:** **HiBid Shadow Play 328319789 CLOSED** (ended Nov 13) — REMOVED; **0 open lots**; Open auctions card section removed. **Craigslist:** 1246/1248 OK (2 failed on the extra `vivicrandall` query only), 0 blocked, 0Δ (same 3 posts / 6 cards; Bradford plate $10 and figurine $20 excluded). **Dealers:** 0Δ (ArtUSA $395/$245/$225, Gallery 601 $215/$195/$195 + OOS wording kept per rule, Beckman Freezer Burn/Hot Date, Kelly’s Lot of 16 $7,500, Prints.com page; Art Brokerage page not itemized). **Facebook Marketplace: BLOCKED** — login wall on all searches (Cheyenne, Dallas; run aborted); 28 existing FB cards carried forward unverified. **Blocked/inconclusive:** Heritage 403, MaxSold CF, Proxibid 404, LiveAuctioneers/AuctionZip/CTBids/estatesales JS shells, eBay search 403.
 
 **2026-11-13 update:** **Auctions:** HiBid 328319789 Shadow Play 27/760 now **$3.00 / 3 bids** (was $2/2), ends **tonight Fri Nov 13 ~8:18pm MST** (soft close). **Not swept this run (limited tooling):** eBay search 403/timeout, Facebook Marketplace, Craigslist, dealers, other auction sites — prior cards carried forward unverified.
 
@@ -39,7 +41,6 @@ Open this folder’s `sale-grid.html` for the visual grid.
 
 | Name | Number | Framed | Price | Source | Listed | Link |
 |---|---|---|---|---|---|---|
-| Shadow Play / Shadowplay (1986) mule deer | **AP 6/50** | Yes (framed & matted) | $2,000 BO | eBay (Kelly's) | relist Oct 27 | [open](https://www.ebay.com/itm/237146903543) |
 | Bunny Berries AP (1994) | AP ed. of 75 | Yes | Inquire ~$1,200 | Art Brokerage | — | [open](https://www.artbrokerage.com/Vivi-Crandall) |
 | Night Shift AP on Paper | AP | Unknown | $949.95 | Prints.com | — | [open](https://www.prints.com/prints.php/Vivi_Crandall/Night_Shift/?artist_id=2367&print_id=23085) |
 | Buddy System Artist Print | #400/760 | Matte | $680 BO | eBay | Jan 6 | [open](https://www.ebay.com/itm/296927806785) |
@@ -58,16 +59,19 @@ Open this folder’s `sale-grid.html` for the visual grid.
 | Name | Number | Framed | Price | Source | Listed | Link |
 |---|---|---|---|---|---|---|
 | Snow Blind – Cougar | — | Unknown | $799.99 BO | eBay | new | [open](https://www.ebay.com/itm/336785838781) |
+| Buddy System – Wolves/Rams | Ed. 760 S/N (no number) | Not stated | $799.99 BO | eBay (PRINTS.COM, Milwaukee WI) | new Nov 10 (relist of ended 336775537256; item ID not captured — link is seller search) | [open](https://www.ebay.com/sch/i.html?_nkw=vivi+crandall+buddy+system+wolves&_ssn=prints.com&_sop=10) |
 | Close Encounter – Grizzly | — | Unknown | $649.99 BO | eBay | relist | [open](https://www.ebay.com/itm/398426068036) |
-| Night Watch | — | Unknown | $409.99 BO | eBay | relist | [open](https://www.ebay.com/itm/336791609503) |
+| Belly Deep and Blowin – Wolf | S/N (no number) | Not stated | $649.99 BO | eBay (PRINTS.COM, Milwaukee WI) | new Nov 10 (relist of ended 820080880399; item ID not captured — link is seller search) | [open](https://www.ebay.com/sch/i.html?_nkw=vivi+crandall+belly+deep+blowin+wolf&_ssn=prints.com&_sop=10) |
+| Night Watch | — | Unknown | $409.99 BO | eBay (PRINTS.COM) | relist Nov 15 (old 336791609503 ended Nov 12; new item ID not captured — link is seller search) | [open](https://www.ebay.com/sch/i.html?_nkw=vivi+crandall+night+watch&_ssn=prints.com&_sop=10) |
 | Totem Pole – Owls | — | Unknown | $399.99 BO | eBay | new | [open](https://www.ebay.com/itm/820191715131) |
 | Wascally Wabbit – Rabbit | — | Unknown | $399.99 BO | eBay | Aug 31 | [open](https://www.ebay.com/itm/398345547823) |
 | Cotton Candy – Deer | S/N, edition of 760 (no number) | Not stated (24×12 in) | $399.99 BIN/BO | eBay (PRINTS.COM, Milwaukee WI) | new Oct 28 (relist of 397737750555) | [open](https://www.ebay.com/itm/820281681458) |
-| Dew Drop Inn – Owl | — | Unknown | $379.99 BO | eBay | relist | [open](https://www.ebay.com/itm/336788864976) |
+| Dew Drop Inn – Owl | — | Unknown | $379.99 BO | eBay (PRINTS.COM) | relist Nov 12 (old 336788864976 ended Nov 10; new item ID not captured — link is seller search) | [open](https://www.ebay.com/sch/i.html?_nkw=vivi+crandall+dew+drop+inn+owl&_ssn=prints.com&_sop=10) |
 | Fandango – Swan | — | Unknown | $359.99 BO | eBay | new | [open](https://www.ebay.com/itm/398452652697) |
 | Hot Cross Buns – Bears | — | Unknown | $349.99 BO | eBay | relist | [open](https://www.ebay.com/itm/820104559469) |
 | Lean Cuisine – Coyote | — | Unknown | $299.99 BO | eBay | relist | [open](https://www.ebay.com/itm/820188275836) |
 | Foxfire – Fox | Not stated | Not stated | $299.99 BIN/BO | eBay (PRINTS.COM, Milwaukee WI) | new Oct 25 (relist of 397737750621) | [open](https://www.ebay.com/itm/820267833012) |
+| Bull Rush – Buffalo | S/N (no number) | Not stated | $299.99 BO | eBay (PRINTS.COM, Milwaukee WI) | new Nov 12 (relist of ended 398379379325; item ID not captured — link is seller search) | [open](https://www.ebay.com/sch/i.html?_nkw=vivi+crandall+bull+rush+buffalo&_ssn=prints.com&_sop=10) |
 | Billy Club – Mountain Goats | Ed. 940 S/N (no number) | Not stated (22×22 in) | $279.99 BO | eBay (PRINTS.COM, Milwaukee WI) | new Nov 4 (relist of 398331258374) | [open](https://www.ebay.com/itm/336876310320) |
 | Skinny Dippin – Moose | Ed. 850 S/N (no number) | Not stated (25.5×20 in image) | $249.99 BO | eBay (PRINTS.COM, Milwaukee WI) | new Nov 9 (relist of ended 336826345327; item ID not captured — link is seller search) | [open](https://www.ebay.com/sch/i.html?_nkw=vivi+crandall+skinny+dippin+moose&_ssn=prints.com&_sop=10) |
 | Tunnel of Love – Bobcats | — | Unknown | $199.99 BO | eBay | relist | [open](https://www.ebay.com/itm/336809934914) |
@@ -78,7 +82,6 @@ Open this folder’s `sale-grid.html` for the visual grid.
 
 | Name | Number | Framed | Price | Source | Listed | Link |
 |---|---|---|---|---|---|---|
-| Lot of 14 wildlife prints framed/rolled | Mixed | Mixed | $7,500 BO | eBay | relist Oct 27 | [open](https://www.ebay.com/itm/336865651528) |
 | Footloose (1985) 40×24 | — | Yes | $750 BO | eBay | May 25 | [open](https://www.ebay.com/itm/226162457012) |
 | Lady in Red (sold-out edition) | Sold out LE | Unknown | $699 BO | eBay | new | [open](https://www.ebay.com/itm/187318511958) |
 | Bunny Berries | 200/760 | Unknown | $525 BO | eBay | Jan 29 | [open](https://www.ebay.com/itm/263465869147) |
@@ -91,7 +94,6 @@ Open this folder’s `sale-grid.html` for the visual grid.
 | THE BILLY CLUB litho | LE hand signed | Unknown | $399.99 BIN | eBay | new | [open](https://www.ebay.com/itm/335180555917) |
 | Fuzz Ball | 85/850 | Unknown | $395 BO | eBay | new | [open](https://www.ebay.com/itm/263579309390) |
 | Cotton Candy (1986) | 369/760 | Unknown | $395 BO | eBay | May 1 | [open](https://www.ebay.com/itm/256914215396) |
-| Night Watch (1985) – deer | 618/760, signed | Not stated | $375 BIN/BO | eBay (Art.Finders.online, Fort Myers FL) | new Nov 8 (relist of ended auction 366778581438; ⚠ same edition # as 256884699324 — both kept) | [open](https://www.ebay.com/itm/366794889934) |
 | Totem Pole – Owls | 107/760 | Unknown | $350 BO | eBay | new | [open](https://www.ebay.com/itm/256945019237) |
 | Running on Empty (unframed, sold-out ed.) | — | No | $350 BO | eBay | new | [open](https://www.ebay.com/itm/284094798226) |
 | Totem Pole – Owls | 343/760 | Unknown | $345 BO | eBay | Mar 20 | [open](https://www.ebay.com/itm/298145049960) |
@@ -140,7 +142,7 @@ Open this folder’s `sale-grid.html` for the visual grid.
 
 | Name | Number | Framed | Price | Source | Listed | Link |
 |---|---|---|---|---|---|---|
-| Lot of 16 wildlife prints (incl. Shadow Play 6/50; see eBay AP above) | Mixed S/N; Shadow Play 6/50 | Mixed (8/8) | $7,500 | Kelly's | — | [open](https://www.kellyscollectiblesmt.com/product/lot-of-16-vivi-crandall-wildlife-prints-framed-and-rolled/) |
+| Lot of 16 wildlife prints (incl. Shadow Play 6/50) | Mixed S/N; Shadow Play 6/50 | Mixed (8/8) | $7,500 | Kelly's | — | [open](https://www.kellyscollectiblesmt.com/product/lot-of-16-vivi-crandall-wildlife-prints-framed-and-rolled/) |
 
 ## Gallery 601
 
@@ -221,14 +223,10 @@ Open this folder’s `sale-grid.html` for the visual grid.
 
 ## Open auctions
 
-**1 OPEN lot (as of Nov 10).** HiBid **328319789** — Signed **27/760** “Shadow Play” by Vivi K. Crandall, framed & matted — Washington Estate Liquidation (Concrete WA) Lot 469; high bid **$2.00 (2 bids)** (was $1.00 / 1), 18% BP; ends **Fri Nov 13 ~8:18pm MST** (soft close); shipping on small items or pickup Nov 14 (card in Open auctions (HiBid)). **Puppy Folly** (Bidsquare / Coeur d'Alene Lot 87) **SOLD at auction Nov 7 — REMOVED.** Prior HiBid **THE I.R.S.** 321230331 ended Mon Sep 28 — $160.
-
-| Name | Number | Framed | Price | Source | Listed | Link |
-|---|---|---|---|---|---|---|
-| Shadow Play | Signed 27/760 | Yes (framed & matted) | Current bid $3.00 (3 bids) +18% BP | HiBid / Washington Estate Liquidation (Concrete WA), Lot 469 | OPEN · new Oct 28 · $3.00 / 3 bids as of Nov 13 (was $2.00 / 2) · ends Fri Nov 13 ~8:18pm MST (soft close) | [open](https://hibid.com/lot/328319789) |
-
+**0 OPEN lots (as of Nov 16).** HiBid **328319789** Shadow Play 27/760 (Washington Estate Liquidation, Concrete WA, Lot 469) **CLOSED** after Nov 13 (HiBid lot page status CLOSED; high bid $120) — REMOVED. Puppy Folly (Bidsquare / CdA Lot 87) sold Nov 7 (removed Nov 10). Prior HiBid **THE I.R.S.** 321230331 ended Mon Sep 28 — $160.
 
 ## Auction sweep notes
+- **2026-11-16:** **0 OPEN** — HiBid 328319789 Shadow Play 27/760 **CLOSED** (page status CLOSED, high bid $120) — removed. HiBid search ("vivi crandall" / "vivi k crandall"): only Bradford Noble Legend plates lot (excluded) + wolf statues (not Vivi art). Bidsquare Puppy Folly sold. Heritage 403, MaxSold Cloudflare, Proxibid 404, LiveAuctioneers empty (JS), AuctionZip/CTBids/estatesales.net JS shells (no Vivi lines), MutualArt/Invaluable no open lots; not cleanly searchable.
 - **2026-11-10:** **1 OPEN** — HiBid 328319789 Shadow Play 27/760 now **$2.00 / 2 bids** (ends Fri Nov 13 ~8:18pm MST). Puppy Folly (Bidsquare / CdA Lot 87) **sold Nov 7 — removed**. WebSearch: no other open Vivi lots (Invaluable results all past). Heritage/MaxSold/Proxibid/CTBids/AuctionZip/LiveAuctioneers not cleanly searchable.
 - **2026-11-07:** **2 OPEN**, 0 new — Puppy Folly (Bidsquare / Coeur d'Alene Lot 87) now **$500 / 1 bid** (was 0; live sale **today** Sat Nov 7 ~1:00pm MST; still pre-sale as of ~9:42am MST) and HiBid 328319789 Shadow Play 27/760 **$1.00 / 1 bid** (unchanged; ends Fri Nov 13 ~8:18pm MST). MutualArt Puppy Folly only; BidSpotter 0; WebSearch past only. Blocked/inconclusive: Heritage 403, MaxSold 403, Proxibid, CTBids, AuctionZip, Invaluable upcoming, Bidsquare search, LiveAuctioneers API 403.
 - **2026-11-04:** **2 OPEN**, 0 new — HiBid 328319789 Shadow Play 27/760 **$1.00 / 1 bid** (was $0 / 0; ends Fri Nov 13 ~8:18pm MST, confirmed) and Puppy Folly (Bidsquare / Coeur d'Alene Lot 87; 0 bids; est $1,000–1,500, start $500; Sat Nov 7 ~1:00pm MST). HiBid 327933687 stein/Bradford closed. LiveAuctioneers API 0, MutualArt Puppy Folly only, estatesales.net 0 Vivi (Costa Mesa sale = Jerry Crandall), BidSpotter 0. Blocked/inconclusive: Heritage 403, MaxSold 403, Proxibid, CTBids, AuctionZip, Invaluable upcoming, Bidsquare search.
