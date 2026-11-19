@@ -1,7 +1,9 @@
 # Vivi Crandall — currently for sale (grid)
 
-Last updated: 2026-11-16 (Mountain). Active buyable only. No plates. Sections sorted price high→low.
+Last updated: 2026-11-19 (Mountain). Active buyable only. No plates. Sections sorted price high→low.
 Open this folder’s `sale-grid.html` for the visual grid.
+
+**2026-11-19 update:** **eBay** (search 403 via curl/Playwright-style; Art cat 550 `vivi crandall` 55 results + `vivi k crandall` 22 read via WebFetch; quoted all-site search timed out): **0 new listings** (prints.com **Running on Empty – Cougar** $149.95 shows “listed 12h ago” = relist of existing card, new item ID not captured). **Price drops:** ★ **Rams in a Mountain Landscape** original oil $4,100→**$4,050** BO (`306373740237`); **Close Encounter** framed (mic234139) $299.99→**$199.99** BO (`820333019948`, verified on item page); **Craigslist Studs** Colorado Springs $175→**$150**. Retitle: mic234139 `820337432195` now “Footloose … #6/670 Framed” $249.99. **Not itemized:** Art.Finders **Night Watch 618/760** $295 auction (0 bids, listed Nov 2) appears in search but item ID/page unread (timeouts) — not added; previous Art.Finders Night Watch listings were seller-ended. **Craigslist:** 1248/1248 OK, 0 blocked; same listings (Roseville 52 prints, Studs, Majesty in the Snow; Bradford plate/figurine excluded). **Dealers:** 0Δ (ArtUSA $395/$245/$225, Gallery 601 same incl. Flat Out/Big Easy/Apple Dumplin OOS, Beckman Freezer Burn/Hot Date, Kelly’s Lot of 16 $7,500; Prints.com catalog JS shell). **Auctions:** HiBid search shows only Lot 375 ‘Six vintage Noble Legend by Vivi Crandall wolf’ (collectible figurines — excluded); LiveAuctioneers/Invaluable (0 lots)/the-saleroom no hits or JS shells; **0 open art lots**. **Facebook Marketplace: BLOCKED/timeout** — 28 cards carried forward unverified. **Blocked:** Art Brokerage 403, Gallery601 curl 406 (WebFetch ok), Kelly’s/vivicrandall.com curl fail, HiBid direct, Heritage/Proxibid/AuctionZip/CTBids/estatesales not re-attempted/JS shells.
 
 **2026-11-16 update:** **eBay** (Playwright search 403 on every retry; read via WebFetch: quoted 233 results, Art cat 550 54 results; item pages via WebFetch, several timed out): **+3 new** (prints.com relists, new item IDs not captured — links are seller searches): **Buddy System – Wolves/Rams** $799.99 BO (Nov 10), **Belly Deep and Blowin – Wolf** $649.99 BO (Nov 10), **Bull Rush – Buffalo** $299.99 BO (Nov 12). **Relinked** (prints.com relists, same price): **Night Watch** $409.99 (relisted Nov 15; old `336791609503` ended Nov 12) and **Dew Drop Inn – Owl** $379.99 (relisted Nov 12; old `336788864976` ended Nov 10). **−3 ended (seller-ended):** ★ **Shadow Play AP 6/50** $2,000 `237146903543` (Kelly’s, ended Nov 11 — artist-proof section card removed; Kelly’s own site Lot of 16 incl. Shadow Play 6/50 still live $7,500), **Lot of 14** $7,500 `336865651528` (Kelly’s, ended Nov 11; Kelly’s eBay store has 0 Vivi results), **Night Watch 618/760** $375 `366794889934` (Art.Finders, ended Nov 14). No price changes found (Rams oil still $4,100). Item pages re-read live: 306373740237, 226162457012, 388603976986, 318816286985, 281783569848, 263579309390, 263465869147, 187318511958, 820333019948, 820337432195, 128073267853, 128016918456, 115419570180; others matched in search results by title/price/seller; **not individually re-verified (timeouts, carried forward):** 237052229118, 177695954724, 188162900242, 326104763355. **Auctions:** **HiBid Shadow Play 328319789 CLOSED** (ended Nov 13) — REMOVED; **0 open lots**; Open auctions card section removed. **Craigslist:** 1246/1248 OK (2 failed on the extra `vivicrandall` query only), 0 blocked, 0Δ (same 3 posts / 6 cards; Bradford plate $10 and figurine $20 excluded). **Dealers:** 0Δ (ArtUSA $395/$245/$225, Gallery 601 $215/$195/$195 + OOS wording kept per rule, Beckman Freezer Burn/Hot Date, Kelly’s Lot of 16 $7,500, Prints.com page; Art Brokerage page not itemized). **Facebook Marketplace: BLOCKED** — login wall on all searches (Cheyenne, Dallas; run aborted); 28 existing FB cards carried forward unverified. **Blocked/inconclusive:** Heritage 403, MaxSold CF, Proxibid 404, LiveAuctioneers/AuctionZip/CTBids/estatesales JS shells, eBay search 403.
 
@@ -51,7 +53,7 @@ Open this folder’s `sale-grid.html` for the visual grid.
 
 | Name | Number | Framed | Price | Source | Listed | Link |
 |---|---|---|---|---|---|---|
-| Rams in a Mountain Landscape | Original oil on canvas | Unknown | $4,100 (was $4,150; prior $4,200) BIN/BO (+$125 ship) | eBay (Shopping Spree, Warrenton VA) | Jun 29 · price drop Nov 10 | [open](https://www.ebay.com/itm/306373740237) |
+| Rams in a Mountain Landscape | Original oil on canvas | Unknown | $4,050 (was $4,100; prior $4,150, $4,200) BO (+$125 ship) | eBay (Shopping Spree, Warrenton VA) | Jun 29 · price drop Nov 19 | [open](https://www.ebay.com/itm/306373740237) |
 | Untitled Cougar Portrait (1996) | Original acrylic on canvas | Yes | Inquire ~$2,000 | Art Brokerage | restored | [open](https://www.artbrokerage.com/Vivi-Crandall) |
 
 ## Newest eBay (prints.com)
@@ -106,11 +108,10 @@ Open this folder’s `sale-grid.html` for the visual grid.
 | Indian Summer | — | Unknown | $300 BO | eBay | Feb 9 | [open](https://www.ebay.com/itm/284179048595) |
 | Wash Bears LTD – Raccoons | 425/760 | Unknown | $299.99 BO | eBay | new | [open](https://www.ebay.com/itm/256887192246) |
 | Foxfire | 166/670 | Yes | $299.99 BO | eBay | Apr 26 | [open](https://www.ebay.com/itm/326104763355) |
-| Close Encounter – Grizzly | Signed (number not stated) | Yes (green/black frame, matted) | $299.99 BIN/BO | eBay (mic234139, Deltona FL) | new Nov 8 | [open](https://www.ebay.com/itm/820333019948) |
 | Totem Pole | 60/760 | Unknown | $295 BO | eBay | Mar 14 | [open](https://www.ebay.com/itm/188162900242) |
 | Kits & Kaboodle | — | Unknown | $255 BO | eBay | live | [open](https://www.ebay.com/itm/294186707664) |
 | Skinny Dippin – Moose | 556/850 | Unknown | $250 BO | eBay | new | [open](https://www.ebay.com/itm/256887188745) |
-| Running on Empty – cougar & ocelot | #6/670 per title (⚠ title edition doesn’t match known 1835 ed.), signed | Yes (dark wood, matted) | $249.99 BIN/BO | eBay (mic234139, Deltona FL) | new Nov 9 | [open](https://www.ebay.com/itm/820337432195) |
+| Footloose (retitled Nov 9; was “Running on Empty – cougar & ocelot”) | #6/670 per title, signed | Yes (dark wood, matted) | $249.99 BIN/BO | eBay (mic234139, Deltona FL) | new Nov 9 | [open](https://www.ebay.com/itm/820337432195) |
 | Skinny Dippin – Moose | — | Unknown | $245 BO | eBay | live | [open](https://www.ebay.com/itm/294817511042) |
 | Wash Bears | — | No | $240 BO | eBay | Feb 4 | [open](https://www.ebay.com/itm/284172848774) |
 | Pickled Tink | 147/760 | Unknown | $230 BO | eBay | new | [open](https://www.ebay.com/itm/256888797093) |
@@ -118,6 +119,7 @@ Open this folder’s `sale-grid.html` for the visual grid.
 | Pickled Tink | 146/760 | Unknown | $225 BO | eBay | new | [open](https://www.ebay.com/itm/256887184715) |
 | Dew Drop Inn – Owl | 782/850 | Yes (pictured) | $221 BIN/BO (was $249 BIN; Best Offer back Nov 4) | eBay | live · price drop Nov 4 | [open](https://www.ebay.com/itm/396201651059) |
 | Billy Club | 425/940 | Unknown | $200 BO | eBay | Dec 21 | [open](https://www.ebay.com/itm/177695954724) |
+| Close Encounter – Grizzly | Signed (number not stated) | Yes (green/black frame, matted) | $199.99 BO (was $299.99 BIN/BO) | eBay (mic234139, Deltona FL) | new Nov 8 · price drop Nov 18 | [open](https://www.ebay.com/itm/820333019948) |
 | Apple Dumplin – Rabbit | S/N litho | Unknown | $196 BIN | eBay (ArtUSA store) | 20% off (was $245) | [open](https://www.ebay.com/itm/147107392278) |
 | Basket Case | LTD ED | Unknown | $195 BO | eBay | new | [open](https://www.ebay.com/itm/293627167014) |
 | Fruit O' the Loom | LTD ED | Unknown | $195 BO | eBay | new | [open](https://www.ebay.com/itm/293023309934) |
@@ -218,7 +220,7 @@ Open this folder’s `sale-grid.html` for the visual grid.
 | Fandango | 340/670 | Unknown | $460 | Craigslist | Roseville, MI | [open](https://www.craigslist.org/view/d/roseville-52-signed-art-prints/qGv2yh3hofZViRCNE9EnqX) |
 | Fogged In | 246/1300 | No | $225 | Craigslist | Roseville, MI | [open](https://www.craigslist.org/view/d/roseville-52-signed-art-prints/qGv2yh3hofZViRCNE9EnqX) |
 | Hang Gliding | 520/1300 | Unknown | $180 | Craigslist | Roseville, MI | [open](https://www.craigslist.org/view/d/roseville-52-signed-art-prints/qGv2yh3hofZViRCNE9EnqX) |
-| Studs (The Dating Game) | 331/450 | Yes (frame 42½×22½", print 35×15") | $175 | Craigslist | Colorado Springs, CO (posted Oct 9) | [open](https://www.craigslist.org/view/d/colorado-springs-vivi-crandall-signed/o4wxWYaVgjXE5Y6u1DeZtx) |
+| Studs (The Dating Game) | 331/450 | Yes (frame 42½×22½", print 35×15") | $150 (was $175) | Craigslist | Colorado Springs, CO (posted Oct 9 · price drop by Nov 19) | [open](https://www.craigslist.org/view/d/colorado-springs-vivi-crandall-signed/o4wxWYaVgjXE5Y6u1DeZtx) |
 | Majesty in the Snow | 1990 signed lithograph | Yes | $75 | Craigslist | Chicago, IL | [open](https://www.craigslist.org/view/d/chicago-1990-signed-vivi-crandall/dtjK5awxsDNnEFhnriD9jN) |
 
 ## Open auctions
