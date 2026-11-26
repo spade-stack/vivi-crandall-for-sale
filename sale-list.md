@@ -1,7 +1,9 @@
 # Vivi Crandall — currently for sale (grid)
 
-Last updated: 2026-11-19 (Mountain). Active buyable only. No plates. Sections sorted price high→low.
+Last updated: 2026-11-25 (Mountain). Active buyable only. No plates. Sections sorted price high→low.
 Open this folder’s `sale-grid.html` for the visual grid.
+
+**2026-11-25 update (full refresh, ~7:30–8:30pm MT):** **eBay** (box curl/Playwright 403; read via WebFetch — all-site `vivi crandall` 280 results + targeted searches + item pages): every known card checked. **REMOVED (sold):** Close Encounter – Grizzly framed (mic234139) `820333019948` sold Nov 22 at $199.99; The Lion in Winter 392/760 `198780170838` sold Nov 20 at $89.90. **Price drops:** Footloose #6/670 (mic234139) $249.99→**$224.99**; Freezer Burn framed (jef_1_foundtreasures) $99→**$84.15**. **+4 new:** Reveille (1983) 35/670 framed $249.99 BO and Flashdance (1983) 38/670 framed $199.99 BO (both mic234139); Lynx print (1991) S/N matted & framed $185 BO (liver-21); Art.Finders **Night Watch 618/760** auction $295, 0 bids, ends Sat Nov 28 ~8:12am MST (item IDs not captured — seller-search links). Kelly's Shadow Play AP / Lot of 14 not live (eBay search 0 results; Kelly's site marks Shadow Play sold). **Prints.com** artist catalog loaded (22 items): **+19 site cards** (cross-channel duplicates of the eBay prints.com listings, incl. ★ Foxfire AP $449.95); **REMOVED** Indian Summer (no longer in catalog); Shangrila/Billy Club now have photos. **Dealers verified:** Art Brokerage (5 Vivi works, same), ArtUSA ($395/$245/$225), Gallery 601 (3 in stock, same), Beckman (same), Kelly's Lot of 16 $7,500. vivicrandall.com down (500). **Facebook Marketplace: VERIFIED** — all 28 item pages opened directly in a signed-in browser: **REMOVED** Northern Lights 727/940 $2,000 Casper (SOLD); Reveille $1,000→**$800**; Studs (Colorado Springs) $175→**$150**; St. Paul print now titled **The Thornbird 517/670**; new-listing searches (4 centers @500 mi, both names) found nothing new (FB keyword search unreliable). **Craigslist:** 1248/1248 searches OK (416 sites × 3 queries), same 3 posts / 6 cards, prices re-read on post pages (0Δ). **Auctions:** +2 upcoming HiBid lots (see Open auctions).
 
 **2026-11-19 update:** **eBay** (search 403 via curl/Playwright-style; Art cat 550 `vivi crandall` 55 results + `vivi k crandall` 22 read via WebFetch; quoted all-site search timed out): **0 new listings** (prints.com **Running on Empty – Cougar** $149.95 shows “listed 12h ago” = relist of existing card, new item ID not captured). **Price drops:** ★ **Rams in a Mountain Landscape** original oil $4,100→**$4,050** BO (`306373740237`); **Close Encounter** framed (mic234139) $299.99→**$199.99** BO (`820333019948`, verified on item page); **Craigslist Studs** Colorado Springs $175→**$150**. Retitle: mic234139 `820337432195` now “Footloose … #6/670 Framed” $249.99. **Not itemized:** Art.Finders **Night Watch 618/760** $295 auction (0 bids, listed Nov 2) appears in search but item ID/page unread (timeouts) — not added; previous Art.Finders Night Watch listings were seller-ended. **Craigslist:** 1248/1248 OK, 0 blocked; same listings (Roseville 52 prints, Studs, Majesty in the Snow; Bradford plate/figurine excluded). **Dealers:** 0Δ (ArtUSA $395/$245/$225, Gallery 601 same incl. Flat Out/Big Easy/Apple Dumplin OOS, Beckman Freezer Burn/Hot Date, Kelly’s Lot of 16 $7,500; Prints.com catalog JS shell). **Auctions:** HiBid search shows only Lot 375 ‘Six vintage Noble Legend by Vivi Crandall wolf’ (collectible figurines — excluded); LiveAuctioneers/Invaluable (0 lots)/the-saleroom no hits or JS shells; **0 open art lots**. **Facebook Marketplace: BLOCKED/timeout** — 28 cards carried forward unverified. **Blocked:** Art Brokerage 403, Gallery601 curl 406 (WebFetch ok), Kelly’s/vivicrandall.com curl fail, HiBid direct, Heritage/Proxibid/AuctionZip/CTBids/estatesales not re-attempted/JS shells.
 
@@ -48,6 +50,7 @@ Open this folder’s `sale-grid.html` for the visual grid.
 | Buddy System Artist Print | #400/760 | Matte | $680 BO | eBay | Jan 6 | [open](https://www.ebay.com/itm/296927806785) |
 | Bunny Berries AP | AP | Unknown | $475 BIN | eBay | Jun 25 | [open](https://www.ebay.com/itm/284488585547) |
 | Foxfire – Fox, Artist's Proof on Paper | AP (no number) | Not stated | $449.99 BIN/BO | eBay (PRINTS.COM, Milwaukee WI) | new Oct 25 (relist of 358352604889) | [open](https://www.ebay.com/itm/820267833090) |
+| Foxfire – Fox, Artist's Proof on Paper | AP (ed. of 50) | Unframed (framing optional) | $449.95 | Prints.com | new to grid Nov 25 (image 19.5×14.5 in) | [open](https://www.prints.com/prints.php/Vivi_Crandall/Foxfire_-_Fox/?artist_id=2367&print_id=27006) |
 
 ## Original paintings
 
@@ -109,29 +112,31 @@ Open this folder’s `sale-grid.html` for the visual grid.
 | Wash Bears LTD – Raccoons | 425/760 | Unknown | $299.99 BO | eBay | new | [open](https://www.ebay.com/itm/256887192246) |
 | Foxfire | 166/670 | Yes | $299.99 BO | eBay | Apr 26 | [open](https://www.ebay.com/itm/326104763355) |
 | Totem Pole | 60/760 | Unknown | $295 BO | eBay | Mar 14 | [open](https://www.ebay.com/itm/188162900242) |
+| Night Watch (1985) – deer · AUCTION | 618/760, signed | Not stated | $295 start, 0 bids · auction ends Sat Nov 28 ~8:12am MST | eBay (art.finders) | listed Nov 2 (item ID not captured — link is seller search) | [open](https://www.ebay.com/sch/i.html?_ssn=art.finders&_nkw=vivi+crandall+night+watch) |
 | Kits & Kaboodle | — | Unknown | $255 BO | eBay | live | [open](https://www.ebay.com/itm/294186707664) |
 | Skinny Dippin – Moose | 556/850 | Unknown | $250 BO | eBay | new | [open](https://www.ebay.com/itm/256887188745) |
-| Footloose (retitled Nov 9; was “Running on Empty – cougar & ocelot”) | #6/670 per title, signed | Yes (dark wood, matted) | $249.99 BIN/BO | eBay (mic234139, Deltona FL) | new Nov 9 | [open](https://www.ebay.com/itm/820337432195) |
+| Reveille (1983) – bull elk | 35/670, signed | Yes (framed) | $249.99 BO | eBay (mic234139, Deltona FL) | new ~Nov 23 (item ID not captured — link is seller search) | [open](https://www.ebay.com/sch/i.html?_ssn=mic234139&_nkw=vivi+crandall+reveille) |
 | Skinny Dippin – Moose | — | Unknown | $245 BO | eBay | live | [open](https://www.ebay.com/itm/294817511042) |
 | Wash Bears | — | No | $240 BO | eBay | Feb 4 | [open](https://www.ebay.com/itm/284172848774) |
 | Pickled Tink | 147/760 | Unknown | $230 BO | eBay | new | [open](https://www.ebay.com/itm/256888797093) |
 | Where's the Beef | LTD ED | Unknown | $225 BO | eBay | new | [open](https://www.ebay.com/itm/294584814545) |
 | Pickled Tink | 146/760 | Unknown | $225 BO | eBay | new | [open](https://www.ebay.com/itm/256887184715) |
+| Footloose (retitled Nov 9; was “Running on Empty – cougar & ocelot”) | #6/670 per title, signed | Yes (dark wood, matted) | $224.99 BIN/BO (was $249.99) | eBay (mic234139, Deltona FL) | new Nov 9 · price drop by Nov 23 | [open](https://www.ebay.com/itm/820337432195) |
 | Dew Drop Inn – Owl | 782/850 | Yes (pictured) | $221 BIN/BO (was $249 BIN; Best Offer back Nov 4) | eBay | live · price drop Nov 4 | [open](https://www.ebay.com/itm/396201651059) |
 | Billy Club | 425/940 | Unknown | $200 BO | eBay | Dec 21 | [open](https://www.ebay.com/itm/177695954724) |
-| Close Encounter – Grizzly | Signed (number not stated) | Yes (green/black frame, matted) | $199.99 BO (was $299.99 BIN/BO) | eBay (mic234139, Deltona FL) | new Nov 8 · price drop Nov 18 | [open](https://www.ebay.com/itm/820333019948) |
+| Flashdance (1983) – whitetail deer | 38/670, signed | Yes (framed) | $199.99 BO | eBay (mic234139, Deltona FL) | new ~Nov 23 (item ID not captured — link is seller search) | [open](https://www.ebay.com/sch/i.html?_ssn=mic234139&_nkw=vivi+crandall+flashdance) |
 | Apple Dumplin – Rabbit | S/N litho | Unknown | $196 BIN | eBay (ArtUSA store) | 20% off (was $245) | [open](https://www.ebay.com/itm/147107392278) |
 | Basket Case | LTD ED | Unknown | $195 BO | eBay | new | [open](https://www.ebay.com/itm/293627167014) |
 | Fruit O' the Loom | LTD ED | Unknown | $195 BO | eBay | new | [open](https://www.ebay.com/itm/293023309934) |
+| Lynx print (1991) | Signed & numbered LE (number not stated) | Yes (matted & framed) | $185 BO | eBay (liver-21) | new ~Nov 24 (item ID not captured — link is search) | [open](https://www.ebay.com/sch/i.html?_nkw=vivi+k+crandall+lynx+print+matted+framed+1991) |
 | Wash Bears Ltd – Raccoons | S/N litho | Unknown | $180 BIN | eBay (ArtUSA store) | 20% off (was $225) | [open](https://www.ebay.com/itm/147111777004) |
 | Running on Empty | 1835 S/N ed. | Unknown | $170 BO | eBay | new | [open](https://www.ebay.com/itm/115419570180) |
 | Hot Date | S/N | Unknown | $155 BO | eBay | live | [open](https://www.ebay.com/itm/295741500341) |
 | Lean Cuisine – Coyote | S/N | Unknown | $155 BO | eBay | live | [open](https://www.ebay.com/itm/294817634766) |
 | Golden Eyes – Cougar (framed) | LE signed | Yes | $131.92 BIN | eBay | new | [open](https://www.ebay.com/itm/128073267853) |
 | Running on Empty (1989) | 230/1835 | Unknown | $125 BO (was $250) | eBay | Aug 8 · price drop Nov 4 | [open](https://www.ebay.com/itm/128016918456) |
-| Freezer Burn – Cougar (framed) | S/N | Yes | $99 BO | eBay | new | [open](https://www.ebay.com/itm/128080827494) |
 | Kits And Kaboodle (1991) | S/N | Unknown | $90 BIN | eBay | live | [open](https://www.ebay.com/itm/354091328693) |
-| The Lion in Winter – cougar | 392/760, signed & numbered litho | Yes (matted & framed) | $89.90 BIN | eBay (shopping*with*gina, West Linn OR) | new Nov 7 | [open](https://www.ebay.com/itm/198780170838) |
+| Freezer Burn – Cougar (framed) | S/N | Yes | $84.15 BO (was $99) | eBay (jef_1_foundtreasures, Manly IA) | new | [open](https://www.ebay.com/itm/128080827494) |
 
 ## Art Brokerage
 
@@ -167,9 +172,26 @@ Open this folder’s `sale-grid.html` for the visual grid.
 | Name | Number | Framed | Price | Source | Listed | Link |
 |---|---|---|---|---|---|---|
 | Night Shift AP on Paper | AP | Unknown | $949.95 | Prints.com | — | [open](https://www.prints.com/prints.php/Vivi_Crandall/Night_Shift/?artist_id=2367&print_id=23085) |
+| Buddy System – Wolves/Rams | Ed. 760 S/N | Unframed (framing optional) | $799.95 | Prints.com | new to grid Nov 25 (image 26.5×20 in) | [open](https://www.prints.com/prints.php/Vivi_Crandall/Buddy_System_-_Wolves_Rams/?artist_id=2367&print_id=23071) |
+| Snow Blind – Cougar | Ed. 940 S/N | Unframed (framing optional) | $799.95 | Prints.com | new to grid Nov 25 (image 12×24 in) | [open](https://www.prints.com/prints.php/Vivi_Crandall/Snow_Blind_-_Cougar/?artist_id=2367&print_id=23089) |
+| Close Encounter – Grizzly | Ed. 760 S/N | Unframed (framing optional) | $649.95 | Prints.com | new to grid Nov 25 (image 16×30 in) | [open](https://www.prints.com/prints.php/Vivi_Crandall/Close_Encounter_-_Grizzly_-_Bear/?artist_id=2367&print_id=37507) |
+| Belly Deep and Blowin – Wolf | Ed. 670 S/N | Unframed (framing optional) | $649.95 | Prints.com | new to grid Nov 25 (image 14.5×19.5 in) | [open](https://www.prints.com/prints.php/Vivi_Crandall/Belly_Deep_and_Blowin_-_Wolf/?artist_id=2367&print_id=22442) |
+| Totem Pole – Owls | Ed. 760 S/N | Unframed (framing optional) | $399.95 | Prints.com | new to grid Nov 25 (image 6×24 in) | [open](https://www.prints.com/prints.php/Vivi_Crandall/Totem_Pole_-_Owls/?artist_id=2367&print_id=7111) |
+| Cotton Candy – Deer | Ed. 760 S/N | Unframed (framing optional) | $399.95 | Prints.com | new to grid Nov 25 (image 24×12 in) | [open](https://www.prints.com/prints.php/Vivi_Crandall/Cotton_Candy_-_Deer/?artist_id=2367&print_id=3799) |
+| Wascally Wabbit – Rabbit | Ed. 760 S/N | Unframed (framing optional) | $399.95 | Prints.com | new to grid Nov 25 (image 12×9 in) | [open](https://www.prints.com/prints.php/Vivi_Crandall/Wascally_Wabbit_-_Rabbit/?artist_id=2367&print_id=31660) |
+| Night Watch | Ed. 760 S/N | Unframed (framing optional) | $389.95 | Prints.com | new to grid Nov 25 (image 11.25×11.25 in) | [open](https://www.prints.com/prints.php/Vivi_Crandall/Night_Watch/?artist_id=2367&print_id=11252) |
 | Shangrila – Figurative | Ed. 940 S/N | Unknown | $379.95 | Prints.com | live | [open](https://www.prints.com/prints.php/Vivi_Crandall/Shangrila_-_Figurative/?artist_id=2367&print_id=8656) |
+| Dew Drop Inn – Owl | Ed. 850 S/N | Unframed (framing optional) | $379.95 | Prints.com | new to grid Nov 25 (image 14×18 in) | [open](https://www.prints.com/prints.php/Vivi_Crandall/Dew_Drop_Inn_-_Owl/?artist_id=2367&print_id=11251) |
+| Fandango – Swan | Ed. 670 S/N | Unframed (framing optional) | $359.95 | Prints.com | new to grid Nov 25 (image 16×20 in) | [open](https://www.prints.com/prints.php/Vivi_Crandall/Fandango_-_Swan/?artist_id=2367&print_id=11257) |
+| Hot Cross Buns – Bears | Ed. 850 S/N | Unframed (framing optional) | $349.95 | Prints.com | new to grid Nov 25 (image 33×16.5 in) | [open](https://www.prints.com/prints.php/Vivi_Crandall/Hot_Cross_Buns_-_Bears/?artist_id=2367&print_id=3200) |
+| Lean Cuisine – Coyote | Ed. 760 S/N | Unframed (framing optional) | $299.95 | Prints.com | new to grid Nov 25 (image 8×9.75 in) | [open](https://www.prints.com/prints.php/Vivi_Crandall/Lean_Cuisine_-_Coyote/?artist_id=2367&print_id=2114) |
+| Bull Rush – Buffalo | Ed. 760 S/N | Unframed (framing optional) | $299.95 | Prints.com | new to grid Nov 25 (image 22.25×34 in) | [open](https://www.prints.com/prints.php/Vivi_Crandall/Bull_Rush_-_Buffalo/?artist_id=2367&print_id=3835) |
+| Foxfire – Fox | Ed. 670 S/N | Unframed (framing optional) | $299.95 | Prints.com | new to grid Nov 25 (image 14.25×19.5 in) | [open](https://www.prints.com/prints.php/Vivi_Crandall/Foxfire_-_Fox/?artist_id=2367&print_id=11256) |
 | Billy Club – Mountain Goats | Ed. 940 S/N | Unknown | $279.95 | Prints.com | — | [open](https://www.prints.com/prints.php/Vivi_Crandall/Billy_Club_-_Mountain_Goats/?artist_id=2367&print_id=4022) |
-| Indian Summer | Ed. 940 S/N | Unframed / framed opts | $239.95 | Prints.com | — | [open](https://www.prints.com/art.php?print_id=11253&type=15) |
+| Skinny Dippin – Moose | Ed. 850 S/N | Unframed (framing optional) | $249.95 | Prints.com | new to grid Nov 25 (image 25.5×20 in) | [open](https://www.prints.com/prints.php/Vivi_Crandall/Skinny_Dippin_-_Moose/?artist_id=2367&print_id=2115) |
+| Tunnel of Love – Bobcats | Ed. 850 S/N | Unframed (framing optional) | $199.95 | Prints.com | new to grid Nov 25 (image 24×18 in) | [open](https://www.prints.com/prints.php/Vivi_Crandall/Tunnel_of_Love_-_Bobcats/?artist_id=2367&print_id=2116) |
+| Running on Empty – Cougar | Ed. 1835 S/N | Unframed (framing optional) | $149.95 | Prints.com | new to grid Nov 25 (image 30×21.75 in) | [open](https://www.prints.com/prints.php/Vivi_Crandall/Running_on_Empty_-_Cougar/?artist_id=2367&print_id=4021) |
+| Wash Bears – Raccoons | Ed. 760 S/N | Unframed (framing optional) | $129.95 | Prints.com | new to grid Nov 25 (image 16.125×20 in) | [open](https://www.prints.com/prints.php/Vivi_Crandall/Wash_Bears_-_Raccoons/?artist_id=2367&print_id=8658) |
 
 ## Beckman Gallery
 
@@ -183,10 +205,9 @@ Open this folder’s `sale-grid.html` for the visual grid.
 | Name | Number | Framed | Price | Source | Location | Link |
 |---|---|---|---|---|---|---|
 | Catwalk | Signed/numbered, LOA | Unknown | $3,000 | Facebook Marketplace | Wellington, CO | [open](https://www.facebook.com/marketplace/item/1730074031561541/) |
-| Northern Lights | 727/940 | Yes (34×34) | $2,000 | Facebook Marketplace (new, listed Oct 12) | Casper, WY | [open](https://www.facebook.com/marketplace/item/1117367754567152/) |
 | Fuzzball | Signed | Yes | $1,100 | Facebook Marketplace | Casper, WY | [open](https://www.facebook.com/marketplace/item/863558626512129/) |
-| Reveille (1983) elk in fog | “Sold out” edition (no number) | Yes (framed 26.5×32 in, print 24×18 in) | $1,000 | Facebook Marketplace (new, listed ~Oct 23) | Douglas, WY | [open](https://www.facebook.com/marketplace/item/29247922864803187/) |
 | Cotton Balls | Signed limited edition | Yes | $850 | Facebook Marketplace | Casper, WY | [open](https://www.facebook.com/marketplace/item/1645426943232504/) |
+| Reveille (1983) elk in fog | “Sold out” edition (no number) | Yes (framed 26.5×32 in, print 24×18 in) | $800 (was $1,000) | Facebook Marketplace (new, listed ~Oct 23) | Douglas, WY | [open](https://www.facebook.com/marketplace/item/29247922864803187/) |
 | Footloose | Signed/numbered | Unknown | $800 | Facebook Marketplace | Cheyenne, WY | [open](https://www.facebook.com/marketplace/item/1090940053371999/) |
 | Fuzzball (1995) | 65/85, signed | Yes (frame 22.5×18.5, print 16×12) | $800 (was $1,200) | Facebook Marketplace (new Oct 19; separate from Casper $1,100) | Douglas, WY | [open](https://www.facebook.com/marketplace/item/1416415274037454/) |
 | Lyra | 116/1300 | Unknown | $500 | Facebook Marketplace | Ships | [open](https://www.facebook.com/marketplace/item/1108398759032104/) |
@@ -196,7 +217,7 @@ Open this folder’s `sale-grid.html` for the visual grid.
 | Tunnel of Love (1989) | 803/850, signed | Yes (oak, double mat) | $400 | Facebook Marketplace (new; same piece as eBay 318816286985) | Milwaukee, WI | [open](https://www.facebook.com/marketplace/item/1062758983166757/) |
 | Perfect Size Seven | Signed/numbered | Unknown | $325 | Facebook Marketplace | Laramie, WY | [open](https://www.facebook.com/marketplace/item/1712742343105425/) |
 | Wolf & Ram | 690/760 | Yes | $190 | Facebook Marketplace | Oklahoma City, OK | [open](https://www.facebook.com/marketplace/item/1299658294967987/) |
-| Studs | Signed/numbered | Yes | $175 | Facebook Marketplace | Colorado Springs, CO | [open](https://www.facebook.com/marketplace/item/1376553854467942/) |
+| Studs | Signed/numbered | Yes | $150 (was $175) | Facebook Marketplace | Colorado Springs, CO | [open](https://www.facebook.com/marketplace/item/1376553854467942/) |
 | Whitetail Buck | Signed, 1990 | Yes | $100 | Facebook Marketplace | Mohnton, PA | [open](https://www.facebook.com/marketplace/item/1865028998205216/) |
 | Swat Team (1989) bobcat kittens | Signed & dated **676/850** | Yes (dark wood, double grey/gold mat) | $100 (was $150; prior $200) | Facebook Marketplace (listed ~Oct 23; price drop Nov 7) | Erie, PA | [open](https://www.facebook.com/marketplace/item/2211041706515737/) |
 | Framed wildlife print | — | Yes | $95 | Facebook Marketplace | Ships | [open](https://www.facebook.com/marketplace/item/4603372776599431/) |
@@ -205,7 +226,7 @@ Open this folder’s `sale-grid.html` for the visual grid.
 | Moon Shadows | 102/1300 | Unknown | $75 | Facebook Marketplace | Clearfield, PA | [open](https://www.facebook.com/marketplace/item/2063318507891740/) |
 | Majesty in the Snow | — | Unknown | $75 | Facebook Marketplace | Dayton, OH | [open](https://www.facebook.com/marketplace/item/2066343267422479/) |
 | Fandango | 309/670, hand-signed (gold ink) | No — unframed, in protective envelope (30×23.5 in) | $68 | Facebook Marketplace (new, listed ~Oct 20) | Longmont, CO | [open](https://www.facebook.com/marketplace/item/2220664628858649/) |
-| Signed numbered print (title not shown) | Signed/numbered | Unknown | $50 | Facebook Marketplace | St. Paul, MN | [open](https://www.facebook.com/marketplace/item/1447760460507436/) |
+| The Thornbird | 517/670 | Unknown | $50 | Facebook Marketplace | St. Paul, MN | [open](https://www.facebook.com/marketplace/item/1447760460507436/) |
 | Majesty in the Snow | — | Unknown | $40 | Facebook Marketplace | San Angelo, TX | [open](https://www.facebook.com/marketplace/item/1351964103724366/) |
 | Startled (per frame plaque) — buck deer & flushing pheasant in snow — artist per seller, not verified | Not stated | Yes (oak frame, gold suede mat; per photo) | $30 | Facebook Marketplace (Anthony Lujan; “Vivi Crandall picture”; Used – Fair; listed ~14 wks ago; added Oct 31) | Powell, WY | [open](https://www.facebook.com/marketplace/item/1014825988065861/) |
 | Pronghorn antelope print (title not shown; FB title “Vice Crandall picture”) — artist per seller, not verified | Not stated | Yes (oak frame, tan mat; per photo) | $30 | Facebook Marketplace (Anthony Lujan; “Vivi Crandall picture”; Used – Fair; listed ~14 wks ago; added Oct 31) | Powell, WY | [open](https://www.facebook.com/marketplace/item/1014459734697719/) |
@@ -225,9 +246,15 @@ Open this folder’s `sale-grid.html` for the visual grid.
 
 ## Open auctions
 
-**0 OPEN lots (as of Nov 16).** HiBid **328319789** Shadow Play 27/760 (Washington Estate Liquidation, Concrete WA, Lot 469) **CLOSED** after Nov 13 (HiBid lot page status CLOSED; high bid $120) — REMOVED. Puppy Folly (Bidsquare / CdA Lot 87) sold Nov 7 (removed Nov 10). Prior HiBid **THE I.R.S.** 321230331 ended Mon Sep 28 — $160.
+**2 upcoming HiBid lots (as of Nov 25)** — Wyoming Estate Services LLC, Casper WY, "Winter 2026 Estate Consignment Auction" (online only, 15% BP, shipping available). Bidding opens **Mon Nov 30 6am MST**; lots begin closing **Wed Dec 9 6pm MST** (staggered, soft close). Also open on eBay: Art.Finders **Night Watch 618/760** auction $295 start, 0 bids, ends Sat Nov 28 ~8:12am MST (card in Other eBay S/N prints). Prior: HiBid 328319789 Shadow Play 27/760 closed Nov 13 at $120; Puppy Folly (Bidsquare/CdA Lot 87) sold Nov 7 ($900 hammer).
+
+| Name | Number | Framed | Price | Source | Listed | Link |
+|---|---|---|---|---|---|---|
+| Fogged In (1992) – American kestrel falcon | Ltd ed. 500/1300 — signed by Gary Crandall ("Mr. C") after Vivi's death, not by Vivi | Yes (7×5 in reveal, 14¾×13 in frame) | No bids yet — bidding opens Mon Nov 30 6am MST (+15% BP) | HiBid / Wyoming Estate Services (Casper WY), Lot 37 | UPCOMING · new Nov 25 · closes from Wed Dec 9 6pm MST | [open](https://hibid.com/lot/333048402/1992-ltd-ed-vivi-crandall-print-fogged-in-falcon) |
+| Black-footed Ferret (1988) print | Not signed or numbered (signed in the plate) | Yes (4×5 in reveal, 11½×12½ in frame) | No bids yet — bidding opens Mon Nov 30 6am MST (+15% BP) | HiBid / Wyoming Estate Services (Casper WY), Lot 239 | UPCOMING · new Nov 25 · closes from Wed Dec 9 6pm MST | [open](https://hibid.com/lot/333048676/1988-vivi-crandall-print-black-footed-ferret) |
 
 ## Auction sweep notes
+- **2026-11-25 (full refresh):** HiBid (both names, loaded) → **+2 upcoming** Wyoming Estate Services lots (Fogged In 500/1300 Lot 37; Black-footed Ferret Lot 239); Lot 375 Noble Legend wolf figurines excluded. Invaluable (loaded, 41 results) — all past sales, 0 upcoming. MutualArt artist page (loaded) — 33 works, all sold/unsold past lots, 0 upcoming. estatesales.net / CTBids search pages loaded, 0 Crandall matches (JS search — weak). **Unverified/blocked:** LiveAuctioneers (empty page), Bidsquare (search ignored query), Heritage (403), Proxibid (500 error), MaxSold (Cloudflare), AuctionZip (no lot search). WebSearch: no other upcoming lots.
 - **2026-11-16:** **0 OPEN** — HiBid 328319789 Shadow Play 27/760 **CLOSED** (page status CLOSED, high bid $120) — removed. HiBid search ("vivi crandall" / "vivi k crandall"): only Bradford Noble Legend plates lot (excluded) + wolf statues (not Vivi art). Bidsquare Puppy Folly sold. Heritage 403, MaxSold Cloudflare, Proxibid 404, LiveAuctioneers empty (JS), AuctionZip/CTBids/estatesales.net JS shells (no Vivi lines), MutualArt/Invaluable no open lots; not cleanly searchable.
 - **2026-11-10:** **1 OPEN** — HiBid 328319789 Shadow Play 27/760 now **$2.00 / 2 bids** (ends Fri Nov 13 ~8:18pm MST). Puppy Folly (Bidsquare / CdA Lot 87) **sold Nov 7 — removed**. WebSearch: no other open Vivi lots (Invaluable results all past). Heritage/MaxSold/Proxibid/CTBids/AuctionZip/LiveAuctioneers not cleanly searchable.
 - **2026-11-07:** **2 OPEN**, 0 new — Puppy Folly (Bidsquare / Coeur d'Alene Lot 87) now **$500 / 1 bid** (was 0; live sale **today** Sat Nov 7 ~1:00pm MST; still pre-sale as of ~9:42am MST) and HiBid 328319789 Shadow Play 27/760 **$1.00 / 1 bid** (unchanged; ends Fri Nov 13 ~8:18pm MST). MutualArt Puppy Folly only; BidSpotter 0; WebSearch past only. Blocked/inconclusive: Heritage 403, MaxSold 403, Proxibid, CTBids, AuctionZip, Invaluable upcoming, Bidsquare search, LiveAuctioneers API 403.
