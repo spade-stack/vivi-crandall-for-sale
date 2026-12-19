@@ -1,6 +1,8 @@
 # Vivi Crandall — currently for sale (grid)
 
-Last updated: 2026-12-16 (Mountain). Active buyable only. No plates. Sections sorted price high→low.
+Last updated: 2026-12-19 (Mountain). Active buyable only. No plates. Sections sorted price high→low.
+
+**2026-12-19 update (~8:45–10:00am MT): +2 adds, 0 removals, 2 price changes.** **+NEW eBay:** Belly Deep and Blowin – Wolf, ed. 670 S/N, ships rolled, **$649.99 BO** `820491389652` (PRINTS.COM relist ~Dec 17). **+NEW Craigslist:** Catwalk (Mountain Lion) 1983, signed 615/670, framed & matted, **$1,800**, Rapid City SD, posted Dec 18. **eBay relist:** Flashdance (1983) 38/670 framed (mic234139) — old `820390173844` ended by seller Dec 17, relisted ~Dec 18 as `820495204174` at **$199.99 → $229.99**; card kept and relinked. **PRICE:** Rams in a Mountain Landscape original oil `306373740237` **$3,950 → $3,900** BO. **eBay** newest-first sweep: no other new art; all other eBay cards live at same US$ price. **Dealers:** Art Brokerage, ArtUSA, Gallery 601, Beckman, Kelly's unchanged; Prints.com unreachable (timeout) → carried forward; vivicrandall.com catalog only. **Craigslist:** 416 sites × 3 queries, 0 blocked; 3 prior posts live, same prices. **Facebook Marketplace:** 4 centers @500 mi × both names, no login wall; 0 new; all 33 tracked listings live, prices unchanged. **Auctions:** 0 open Vivi art lots (HiBid open lots are Bradford plates/decor only; LiveAuctioneers no upcoming; Invaluable 0 for sale). Unverified/blocked: Heritage, Proxibid, MutualArt, Bidsquare, MaxSold, AuctionZip, CTBids, estatesales.net, eBay auction filter. **Other marketplace (not on grid):** Kashew — Night Shift 215/2500 framed $246.85, Upscale Consignment, Gladstone OR: https://www.kashew.com/item/signed-limited-edition-print-night-shift-by-vivi-crandall
 Open this folder’s `sale-grid.html` for the visual grid.
 
 **2026-12-16 update (~9:00–9:45am MT): +4 FB ADDS (non-FB: 0 adds, 0 removals, 0 price changes; FB: +4 adds).** **eBay** (box curl 403; WebFetch): quoted "vivi crandall" 222 results + Art-cat 550 page — newest art listings still prints.com relists from Dec 1–10 and jdayen Night Watch (Dec 7); no new art item IDs; plates/ornaments excluded. Item pages re-verified live at same prices: Rams original oil $3,950, Footloose $750, Lady in Red $625, Bunny Berries 200/760 $525, Snow Blind jer-3735 $500, Swat Team $425. *Unverified:* `vivi k crandall` query timed out 3×. **Dealers (curl):** 30/30 product pages 200, prices/stock identical to Dec 13; Art Brokerage 403, Kelly's and vivicrandall.com connection failed from box → carried forward. **Craigslist:** 416 sites × 3 queries = 1,248/1,248 OK, 0 blocked; same 3 art posts (Studs $150 Colorado Springs, Majesty $75 Chicago, Roseville lot) — 0Δ. **Auctions:** 0 open Vivi art lots — HiBid open (3 name variants) only Bradford plates lot 550 (excluded); LiveAuctioneers 0 upcoming; Invaluable artist page 0 for sale. *Blocked/unverified:* Heritage (403/timeout), Proxibid (403), MutualArt (captcha/timeout), Bidsquare (captcha), MaxSold (403), AuctionZip (404/WAF), CTBids (conn fail), estatesales.net (no results rendered), eBay auction filter (403). **Facebook Marketplace (separate browser sweep, later Dec 16): +4 NEW, all verified live:** Belly-Deep and Blowin’ 577/670 framed **$375** (Westmont, IL) `992539230146154`; Continental Divide East & West set 1987, signed & numbered, framed 38×31 **$325** (Shelbyville, IN) `1798123904590828`; Night Shift mountain lion 1855/2500 framed **$100** (was $150; Ooltewah, TN) `1612241606881575`; Dew Drop Inn screech owl ©1988 signed, framed & matted **$60** (was $200; Excelsior/Deephaven, MN) `1016310924306114`. FB search (Cheyenne, Dallas, Chicago, NYC × both names, no login wall) found nothing else; the 29 existing FB cards carried forward unchanged.
@@ -70,7 +72,7 @@ Open this folder’s `sale-grid.html` for the visual grid.
 
 | Name | Number | Framed | Price | Source | Listed | Link |
 |---|---|---|---|---|---|---|
-| Rams in a Mountain Landscape | Original oil on canvas | Unknown | $3,950 (was $4,050; prior $4,100, $4,150, $4,200) BO (+$125 ship) | eBay (Shopping Spree, Warrenton VA) | Jun 29 · price drop Nov 19 | [open](https://www.ebay.com/itm/306373740237) |
+| Rams in a Mountain Landscape | Original oil on canvas | Unknown | $3,900 (was $3,950; prior $4,050, $4,100, $4,150, $4,200) BO (+$125 ship) | eBay (Shopping Spree, Warrenton VA) | Jun 29 · price drop Dec 19 (prior Nov 19) | [open](https://www.ebay.com/itm/306373740237) |
 | Untitled Cougar Portrait (1996) | Original acrylic on canvas | Yes | Inquire ~$2,000 | Art Brokerage | restored | [open](https://www.artbrokerage.com/Vivi-Crandall) |
 
 ## Newest eBay (prints.com)
@@ -79,6 +81,7 @@ Open this folder’s `sale-grid.html` for the visual grid.
 |---|---|---|---|---|---|---|
 | Snow Blind – Cougar | — | Unknown | $799.99 BO | eBay | new | [open](https://www.ebay.com/itm/336785838781) |
 | Close Encounter – Grizzly | — | Unknown | $649.99 BO | eBay | relist | [open](https://www.ebay.com/itm/398426068036) |
+| Belly Deep and Blowin – Wolf | Ed. 670 S/N (no number), signed | No — ships rolled (14.5×19.5 in image) | $649.99 BO (free US shipping) | eBay (PRINTS.COM, Milwaukee WI) | relist ~Dec 17 (old 820080880399 ended Nov 2; new, found Dec 19) | [open](https://www.ebay.com/itm/820491389652) |
 | Night Watch | — | Unknown | $409.99 BO | eBay (PRINTS.COM) | relist Nov 15 (old 336791609503 ended Nov 12; new item ID captured Dec 15) | [open](https://www.ebay.com/itm/820359550700) |
 | Totem Pole – Owls | — | Unknown | $399.99 BO | eBay | new | [open](https://www.ebay.com/itm/820424629261) |
 | Wascally Wabbit – Rabbit | — | Unknown | $399.99 BO | eBay | Aug 31 | [open](https://www.ebay.com/itm/398345547823) |
@@ -130,8 +133,8 @@ Open this folder’s `sale-grid.html` for the visual grid.
 | Pickled Tink | 147/760 | Unknown | $230 BO | eBay | new | [open](https://www.ebay.com/itm/256888797093) |
 | Where's the Beef | LTD ED | Unknown | $225 BO | eBay | new | [open](https://www.ebay.com/itm/294584814545) |
 | Pickled Tink | 146/760 | Unknown | $225 BO | eBay | new | [open](https://www.ebay.com/itm/256887184715) |
+| Flashdance (1983) – whitetail deer | 38/670, signed | Yes (matted & framed, wood frame, acrylic glazing; ~30×36 in outside) | $229.99 (was $199.99) BIN/BO | eBay (mic234139, Deltona FL) | relisted ~Dec 18 (old 820390173844 ended by seller Dec 17) | [open](https://www.ebay.com/itm/820495204174) |
 | Billy Club | 425/940 | Unknown | $200 BO | eBay | Dec 21 | [open](https://www.ebay.com/itm/177695954724) |
-| Flashdance (1983) – whitetail deer | 38/670, signed | Yes (framed) | $199.99 BO | eBay (mic234139, Deltona FL) | new ~Nov 23 (item ID captured Dec 15) | [open](https://www.ebay.com/itm/820390173844) |
 | Dew Drop Inn – Owl | 782/850 | Yes (pictured) | $199 BIN/BO (was $221; $249 BIN before Nov 4) | eBay | live · price drop Nov 4 | [open](https://www.ebay.com/itm/396201651059) |
 | Apple Dumplin – Rabbit | S/N litho | Unknown | $196 BIN | eBay (ArtUSA store) | 20% off (was $245) | [open](https://www.ebay.com/itm/147107392278) |
 | Basket Case | LTD ED | Unknown | $195 BO | eBay | new | [open](https://www.ebay.com/itm/293627167014) |
@@ -249,6 +252,7 @@ Open this folder’s `sale-grid.html` for the visual grid.
 
 | Name | Number | Framed | Price | Source | Listed | Link |
 |---|---|---|---|---|---|---|
+| Catwalk (Mountain Lion) (1983) | Signed, **615/670** | Yes (framed & matted, ~26W×32H) | $1,800 | Craigslist (new, found Dec 19; posted Dec 18) | Rapid City, SD | [open](https://www.craigslist.org/view/d/rapid-city-catwalk-by-vivi-crandall/dhvickC7QA8AQYLpaG6oTr) |
 | Belly Deep And Blowin | 300/670 | Unknown | $750 | Craigslist | Roseville, MI | [open](https://www.craigslist.org/view/d/roseville-52-signed-art-prints/qGv2yh3hofZViRCNE9EnqX) |
 | Fandango | 340/670 | Unknown | $460 | Craigslist | Roseville, MI | [open](https://www.craigslist.org/view/d/roseville-52-signed-art-prints/qGv2yh3hofZViRCNE9EnqX) |
 | Fogged In | 246/1300 | No | $225 | Craigslist | Roseville, MI | [open](https://www.craigslist.org/view/d/roseville-52-signed-art-prints/qGv2yh3hofZViRCNE9EnqX) |
