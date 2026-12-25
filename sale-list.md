@@ -1,6 +1,8 @@
 # Vivi Crandall — currently for sale (grid)
 
-Last updated: 2026-12-22 (Mountain). Active buyable only. No plates. Sections sorted price high→low.
+Last updated: 2026-12-25 (Mountain). Active buyable only. No plates. Sections sorted price high→low.
+
+**2026-12-25 update (~8:46–9:20am MT): 0 adds, 5 removals, 1 price change.** **REMOVED (eBay ended by seller Wed Dec 23, 6:42 PM; no relist found):** Close Encounter – Grizzly $649.99 BO `398426068036` (PRINTS.COM); Tunnel of Love – Bobcats $199.99 BO `336809934914` (PRINTS.COM). Prints.com dealer cards for both stay live ($649.95 and $199.95). **REMOVED (Facebook unavailable):** Studs $150 Colorado Springs `1376553854467942`; Night Shift mountain lion 1855/2500 $100 Ooltewah TN `1612241606881575`. **REMOVED (Craigslist deleted by author):** Studs (The Dating Game) 331/450 $150 Colorado Springs. **PRICE:** Facebook Apple Dumpling `1849788486193503` Gillette WY **$400 → $300** (410/760, framed). **Terms, not price:** eBay Foxfire 166/670 framed `326104763355` still $299.99, but the listing no longer says or Best Offer. **eBay** newest-first sweep: no new art; 65 of 67 tracked eBay listings live at the same US$ price. **Dealers:** Art Brokerage, ArtUSA, Gallery 601, Beckman, Kelly's unchanged; Prints.com reachable again, 22/22 unchanged; vivicrandall.com catalog only. **Craigslist:** 416 sites × 3 queries, 0 blocked; remaining posts live, same prices. **Facebook Marketplace:** 4 centers @500 mi × both names, no login wall; 0 new; 33 listings remain live. **Auctions:** 0 open Vivi art lots. Unverified/blocked: Bidsquare, MaxSold, CTBids, estatesales.net, MutualArt; Invaluable keyword search unrendered (artist page 0 for sale). **Other marketplace (not on grid):** Kashew — Night Shift 215/2500 framed $246.85 still appears buyable.
 
 **2026-12-22 update (~8:55–9:20am MT): +3 adds, 0 removals, 1 price change.** **+NEW eBay:** Buddy System – Wolves Rams, ed. 760 S/N, signed, 1989 offset lithograph, ships rolled, **$799.99 BO** `336954683773` (PRINTS.COM relist, listed ~Dec 21 evening). **+NEW Facebook:** Wascally Wabbit (1987) **257/760**, hand-signed, framed & double-matted, **$250**, Billings MT `4559487400971406`; IRS grizzly (©1998) **511/940**, signed, framed, **$575**, Montrose CO `1853403315934128`. **PRICE:** Facebook Raccoons (1988) `1425475749417822` **$60 → $40**. **eBay** newest-first sweep: no other new art; all 66 eBay cards live at same US$ price. **Dealers:** Art Brokerage, ArtUSA, Gallery 601, Beckman, Kelly's unchanged; Prints.com unreachable (timeout) → carried forward; vivicrandall.com catalog only. **Craigslist:** 416 sites × 3 queries, 0 blocked; 4 prior posts live, same prices. **Facebook Marketplace:** 4 centers @500 mi × both names, no login wall; all 33 tracked listings live. **Auctions:** 0 open Vivi art lots. Unverified/blocked: Bidsquare, MaxSold, CTBids, estatesales.net; MutualArt past results only; Invaluable keyword search unrendered. **Other marketplace (not on grid):** Kashew — Night Shift 215/2500 framed $246.85 still appears buyable.
 
@@ -83,7 +85,6 @@ Open this folder’s `sale-grid.html` for the visual grid.
 |---|---|---|---|---|---|---|
 | Buddy System – Wolves Rams | Ed. 760 S/N, signed (1989 offset lithograph, 20×26.5 in) | Not stated — ships rolled | $799.99 BO | eBay (PRINTS.COM, Milwaukee WI) | relist ~Dec 21 (old 336775537256 ended Nov 2; new, found Dec 22) | [open](https://www.ebay.com/itm/336954683773) |
 | Snow Blind – Cougar | — | Unknown | $799.99 BO | eBay | new | [open](https://www.ebay.com/itm/336785838781) |
-| Close Encounter – Grizzly | — | Unknown | $649.99 BO | eBay | relist | [open](https://www.ebay.com/itm/398426068036) |
 | Belly Deep and Blowin – Wolf | Ed. 670 S/N (no number), signed | No — ships rolled (14.5×19.5 in image) | $649.99 BO (free US shipping) | eBay (PRINTS.COM, Milwaukee WI) | relist ~Dec 17 (old 820080880399 ended Nov 2; new, found Dec 19) | [open](https://www.ebay.com/itm/820491389652) |
 | Night Watch | — | Unknown | $409.99 BO | eBay (PRINTS.COM) | relist Nov 15 (old 336791609503 ended Nov 12; new item ID captured Dec 15) | [open](https://www.ebay.com/itm/820359550700) |
 | Totem Pole – Owls | — | Unknown | $399.99 BO | eBay | new | [open](https://www.ebay.com/itm/820424629261) |
@@ -97,7 +98,6 @@ Open this folder’s `sale-grid.html` for the visual grid.
 | Bull Rush – Buffalo | S/N (no number) | Not stated | $299.99 BO | eBay (PRINTS.COM, Milwaukee WI) | new Nov 12 (relist of ended 398379379325; item ID captured Dec 15) | [open](https://www.ebay.com/itm/820348928872) |
 | Billy Club – Mountain Goats | Ed. 940 S/N (no number) | Not stated (22×22 in) | $279.99 BO | eBay (PRINTS.COM, Milwaukee WI) | relist ~Dec 5–6 (old 336876310320 ended Dec 2; new item ID captured Dec 15) | [open](https://www.ebay.com/itm/820442859983) |
 | Skinny Dippin – Moose | Ed. 850 S/N (no number) | Not stated (25.5×20 in image) | $249.99 BO | eBay (PRINTS.COM, Milwaukee WI) | new Nov 9 (relist of ended 336826345327; item ID captured Dec 15) | [open](https://www.ebay.com/itm/920242410830) |
-| Tunnel of Love – Bobcats | — | Unknown | $199.99 BO | eBay | relist | [open](https://www.ebay.com/itm/336809934914) |
 | Running on Empty – Cougar | — | Unknown | $149.95 BO | eBay | relist | [open](https://www.ebay.com/itm/820371255380) |
 | Wash Bears – Raccoons | — | Unknown | $129.95 BO | eBay | new | [open](https://www.ebay.com/itm/820424629272) |
 
@@ -127,7 +127,7 @@ Open this folder’s `sale-grid.html` for the visual grid.
 | Flashdance – Deer | 246/670 | Unknown | $300 BO | eBay | live | [open](https://www.ebay.com/itm/256901840410) |
 | Indian Summer | — | Unknown | $300 BO | eBay | Feb 9 | [open](https://www.ebay.com/itm/284179048595) |
 | Wash Bears LTD – Raccoons | 425/760 | Unknown | $299.99 BO | eBay | new | [open](https://www.ebay.com/itm/256887192246) |
-| Foxfire | 166/670 | Yes | $299.99 BO | eBay | Apr 26 | [open](https://www.ebay.com/itm/326104763355) |
+| Foxfire | 166/670 | Yes | $299.99 (Best Offer no longer offered) | eBay | Apr 26 | [open](https://www.ebay.com/itm/326104763355) |
 | Totem Pole | 60/760 | Unknown | $295 BO | eBay | Mar 14 | [open](https://www.ebay.com/itm/188162900242) |
 | Kits & Kaboodle | — | Unknown | $255 BO | eBay | live | [open](https://www.ebay.com/itm/294186707664) |
 | Skinny Dippin – Moose | 556/850 | Unknown | $250 BO | eBay | new | [open](https://www.ebay.com/itm/256887188745) |
@@ -225,18 +225,16 @@ Open this folder’s `sale-grid.html` for the visual grid.
 | IRS — grizzly bear (©1998) | Signed, **511/940** | Yes (brown wood frame, dark green mat, 44×36.5 in) | $575 | Facebook Marketplace (new, found Dec 22; listed ~5 hrs earlier) | Montrose, CO | [open](https://www.facebook.com/marketplace/item/1853403315934128/) |
 | Lyra | 116/1300 | Unknown | $500 | Facebook Marketplace | Ships | [open](https://www.facebook.com/marketplace/item/1108398759032104/) |
 | Fandango | 1986 limited edition | Yes | $500 | Facebook Marketplace | Casper, WY | [open](https://www.facebook.com/marketplace/item/1788972918944457/) |
-| Apple Dumpling | — | Unknown | $400 | Facebook Marketplace | Gillette, WY | [open](https://www.facebook.com/marketplace/item/1849788486193503/) |
 | Wash Bears | Signed | Yes | $400 | Facebook Marketplace | Casper, WY | [open](https://www.facebook.com/marketplace/item/1664890634602247/) |
 | Tunnel of Love (1989) | 803/850, signed | Yes (oak, double mat) | $400 | Facebook Marketplace (new; same piece as eBay 318816286985) | Milwaukee, WI | [open](https://www.facebook.com/marketplace/item/1062758983166757/) |
 | Belly-Deep and Blowin’ (Vivi K. Crandall) | **577/670**, limited edition (image 19.5×23.5 in) | Yes (framed 23×27 in outside; used – good) | $375 | Facebook Marketplace (new, found Dec 16; door pickup) | Westmont, IL | [open](https://www.facebook.com/marketplace/item/992539230146154/) |
 | Perfect Size Seven | Signed/numbered | Unknown | $325 | Facebook Marketplace | Laramie, WY | [open](https://www.facebook.com/marketplace/item/1712742343105425/) |
 | Continental Divide — East & West set (1987), two bull elk prints | Signed & numbered (edition not stated) | Yes (framed, 38×31 in) | $325 | Facebook Marketplace (new, found Dec 16) | Shelbyville, IN | [open](https://www.facebook.com/marketplace/item/1798123904590828/) |
+| Apple Dumpling | 410/760 | Yes (framed; certificate of authenticity) | $300 (was $400) | Facebook Marketplace | Gillette, WY | [open](https://www.facebook.com/marketplace/item/1849788486193503/) |
 | Wascally Wabbit (1987) | Hand-signed in gold, **257/760** | Yes (framed & double-matted, 21.5×17.5 in) | $250 | Facebook Marketplace (new, found Dec 22; listed ~1 day earlier; Lockwood pickup, cash only) | Billings, MT | [open](https://www.facebook.com/marketplace/item/4559487400971406/) |
 | Wolf & Ram | 690/760 | Yes | $190 | Facebook Marketplace | Oklahoma City, OK | [open](https://www.facebook.com/marketplace/item/1299658294967987/) |
-| Studs | Signed/numbered | Yes | $150 (was $175) | Facebook Marketplace | Colorado Springs, CO | [open](https://www.facebook.com/marketplace/item/1376553854467942/) |
 | Whitetail Buck | Signed, 1990 | Yes | $100 | Facebook Marketplace | Mohnton, PA | [open](https://www.facebook.com/marketplace/item/1865028998205216/) |
 | Finders Keepers (1987) | **252/670**, signed (40×27 in) | Yes (professionally framed) | $100 (was $150; +$22.72 ship) | Facebook Marketplace (new, found Dec 15) | Ships | [open](https://www.facebook.com/marketplace/item/1488599585463487/) |
-| Night Shift — mountain lion | Signed & numbered **1855/2500** | Yes (framed, ~30.5×27 in) | $100 (was $150) | Facebook Marketplace (new, found Dec 16) | Ooltewah, TN | [open](https://www.facebook.com/marketplace/item/1612241606881575/) |
 | Framed wildlife print (“Freezer Burn”, cougar, 1986) | — | Yes | $95 | Facebook Marketplace | Burbank, CA (ships) | [open](https://www.facebook.com/marketplace/item/4603372776599431/) |
 | Eye of the Storm — bighorn sheep, commemorating 20 years of the Foundation for North American Wild Sheep (1977–1997); Vivi K. Crandall per seller | Not stated (21" × 28 5/8") | Unknown | $95 (was $500; make an offer) | Facebook Marketplace (Claudia May Schenk; Used – like new; added Nov 1) | Idaho Falls, ID | [open](https://www.facebook.com/marketplace/item/1034275702731821/) |
 | Framed wolf print | — | Yes | $90 | Facebook Marketplace | Burbank, CA (ships) | [open](https://www.facebook.com/marketplace/item/1056972623386149/) |
@@ -262,7 +260,6 @@ Open this folder’s `sale-grid.html` for the visual grid.
 | Fandango | 340/670 | Unknown | $460 | Craigslist | Roseville, MI | [open](https://www.craigslist.org/view/d/roseville-52-signed-art-prints/qGv2yh3hofZViRCNE9EnqX) |
 | Fogged In | 246/1300 | No | $225 | Craigslist | Roseville, MI | [open](https://www.craigslist.org/view/d/roseville-52-signed-art-prints/qGv2yh3hofZViRCNE9EnqX) |
 | Hang Gliding | 520/1300 | Unknown | $180 | Craigslist | Roseville, MI | [open](https://www.craigslist.org/view/d/roseville-52-signed-art-prints/qGv2yh3hofZViRCNE9EnqX) |
-| Studs (The Dating Game) | 331/450 | Yes (frame 42½×22½", print 35×15") | $150 (was $175) | Craigslist | Colorado Springs, CO (posted Oct 9 · price drop by Nov 19) | [open](https://www.craigslist.org/view/d/colorado-springs-vivi-crandall-signed/o4wxWYaVgjXE5Y6u1DeZtx) |
 | Majesty in the Snow | 1990 signed lithograph | Yes | $75 | Craigslist | Chicago, IL | [open](https://www.craigslist.org/view/d/chicago-1990-signed-vivi-crandall/dtjK5awxsDNnEFhnriD9jN) |
 
 ## Open auctions
